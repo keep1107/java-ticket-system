@@ -74,7 +74,7 @@ private void stop(int ms){
           sleep(ms)
        }catch(InterruptedException e){ }
         
-      }
+      }//有改到嗎？
 
 
 
